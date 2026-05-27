@@ -7,7 +7,7 @@ import org.testng.annotations.Test;
 
 import io.appium.java_client.AppiumBy;
 
-public class AD_SwipeTest extends BaseTest {
+public class AD_SwipeTest extends AD_BaseTest {
 	
 	@Test
 	public void swipe() throws InterruptedException {

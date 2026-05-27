@@ -12,7 +12,9 @@ import org.openqa.selenium.WebElement;
 import org.openqa.selenium.remote.RemoteWebElement;
 import org.openqa.selenium.support.ui.WebDriverWait;
 import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.testng.annotations.AfterClass;
 import org.testng.annotations.AfterMethod;
+import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeMethod;
 import org.testng.ITestContext;
 
@@ -23,13 +25,13 @@ import io.appium.java_client.android.options.UiAutomator2Options;
 import io.appium.java_client.service.local.AppiumDriverLocalService;
 import io.appium.java_client.service.local.AppiumServiceBuilder;
 
-public class BaseTest {
+public class GS_BaseTest {
 	// This is a base test class, not a test itself
 	
 	public AndroidDriver driver;
 	public AppiumDriverLocalService service;
 	
-	@BeforeMethod
+	@BeforeClass
 	public void ConfigureAppium(ITestContext context) throws MalformedURLException, URISyntaxException {
 	
 			service = new AppiumServiceBuilder().withAppiumJS(new File("C:\\Users\\sande\\AppData\\Roaming\\npm\\node_modules\\appium\\build\\lib\\main.js"))
@@ -39,20 +41,14 @@ public class BaseTest {
 			UiAutomator2Options options = new UiAutomator2Options();
 			options.setDeviceName("Pixel10Emulator");
 			
-			// Get the test method name and select appropriate APK
-			String testMethodName = context.getAllTestMethods()[0].getMethodName();
-			String appPath;
-			
-			if (testMethodName.startsWith("AD_")) {
-				appPath = "C:\\Users\\sande\\eclipse-workspace\\AppiumAutomation\\AppiumAutomation\\src\\test\\java\\resources\\ApiDemos-debug.apk";
-			} else {
-				appPath = "C:\\Users\\sande\\eclipse-workspace\\AppiumAutomation\\AppiumAutomation\\src\\test\\java\\resources\\General-Store.apk";
-			} 
-			
-			options.setApp(appPath);
 			// download the chromeDriver executable and set the path here if you want to test on chrome browser in case of hybrid app
 			options.setChromedriverExecutable("C:\\Users\\sande\\eclipse-workspace\\AppiumAutomation\\AppiumAutomation\\src\\test\\java\\resources\\chromedriver.exe");
+						
 			
+			
+			options.setApp("C:\\Users\\sande\\eclipse-workspace\\AppiumAutomation\\AppiumAutomation\\src\\test\\java\\resources\\General-Store.apk");
+		
+						
 			options.setAutoGrantPermissions(true);
 			options.setCapability("adbExecTimeout", 60000);
 			options.setCapability("appWaitDuration", 60000);
@@ -86,7 +82,7 @@ public class BaseTest {
 	}
 	
 	
-	@AfterMethod
+	@AfterClass
 	public void tearDown() {
 	
 		driver.quit();

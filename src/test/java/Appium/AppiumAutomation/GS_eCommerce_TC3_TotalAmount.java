@@ -13,7 +13,7 @@ import org.testng.annotations.Test;
 
 import io.appium.java_client.AppiumBy;
 
-public class GS_eCommerce_TC3_TotalAmount extends BaseTest {
+public class GS_eCommerce_TC3_TotalAmount extends GS_BaseTest {
 	
 	public String productName;
 

@@ -3,7 +3,7 @@ package Appium.AppiumAutomation;
 import org.testng.annotations.Test;
 import io.appium.java_client.AppiumBy;
 
-public class AD_ScrollTest extends BaseTest {
+public class AD_ScrollTest extends AD_BaseTest {
 	
 	@Test
 	public void longPressTest() throws InterruptedException {

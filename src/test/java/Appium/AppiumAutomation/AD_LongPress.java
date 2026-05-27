@@ -13,7 +13,7 @@ import org.testng.annotations.Test;
 
 import io.appium.java_client.AppiumBy;
 
-public class AD_LongPress extends BaseTest {
+public class AD_LongPress extends AD_BaseTest {
 	
 	@Test
 	public void longPressTest() throws InterruptedException {

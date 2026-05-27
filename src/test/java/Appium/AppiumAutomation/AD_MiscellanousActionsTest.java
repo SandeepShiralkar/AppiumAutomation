@@ -22,7 +22,7 @@ import io.appium.java_client.android.nativekey.AndroidKey;
 import io.appium.java_client.android.nativekey.KeyEvent;
 
 
-public class AD_MiscellanousActionsTest extends BaseTest {
+public class AD_MiscellanousActionsTest extends AD_BaseTest {
 
 	@Test
 	public void AppiumTest() throws MalformedURLException, URISyntaxException, InterruptedException {

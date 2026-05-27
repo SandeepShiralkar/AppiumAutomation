@@ -16,7 +16,7 @@ import io.appium.java_client.AppiumBy;
 import io.appium.java_client.android.nativekey.AndroidKey;
 import io.appium.java_client.android.nativekey.KeyEvent;
 
-public class GS_eCommerce_TC4_HybridApp extends BaseTest {
+public class GS_eCommerce_TC4_HybridApp extends GS_BaseTest {
 	
 	public String productName;
 

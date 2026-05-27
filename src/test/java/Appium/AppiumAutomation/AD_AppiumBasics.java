@@ -13,7 +13,7 @@ import org.testng.annotations.Test;
 import io.appium.java_client.AppiumBy;
 
 
-public class AD_AppiumBasics extends BaseTest {
+public class AD_AppiumBasics extends AD_BaseTest {
 
 	@Test
 	public void AppiumTest() throws MalformedURLException, URISyntaxException, InterruptedException {

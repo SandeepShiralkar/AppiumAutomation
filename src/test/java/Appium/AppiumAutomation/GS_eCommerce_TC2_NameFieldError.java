@@ -10,7 +10,7 @@ import org.testng.annotations.Test;
 
 import io.appium.java_client.AppiumBy;
 
-public class GS_eCommerce_TC2_NameFieldError extends BaseTest {
+public class GS_eCommerce_TC2_NameFieldError extends GS_BaseTest {
 	
 	public String productName;
 

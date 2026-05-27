@@ -5,7 +5,7 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 import io.appium.java_client.AppiumBy;
 
-public class AD_DragDropTest extends BaseTest {
+public class AD_DragDropTest extends AD_BaseTest {
 	
 	@Test
 	public void DragDrop() throws InterruptedException {
