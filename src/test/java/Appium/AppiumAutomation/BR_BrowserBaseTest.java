@@ -23,7 +23,7 @@ import io.appium.java_client.android.options.UiAutomator2Options;
 import io.appium.java_client.service.local.AppiumDriverLocalService;
 import io.appium.java_client.service.local.AppiumServiceBuilder;
 
-public class BrowserBaseTest {
+public class BR_BrowserBaseTest {
 	// This is a base test class, not a test itself
 	
 	public AndroidDriver driver;

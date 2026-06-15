@@ -10,48 +10,6 @@
           <include name="testMobileBrowser"/>
         </methods>
       </class> <!-- Appium.AppiumAutomation.MobileBrowserTest -->
-      <class name="Appium.AppiumAutomation.AD_LongPress">
-        <methods>
-          <include name="ConfigureAppium"/>
-          <include name="longPressTest"/>
-          <include name="tearDown"/>
-        </methods>
-      </class> <!-- Appium.AppiumAutomation.AD_LongPress -->
-      <class name="Appium.AppiumAutomation.AD_MiscellanousActionsTest">
-        <methods>
-          <include name="AppiumTest"/>
-          <include name="ConfigureAppium"/>
-          <include name="tearDown"/>
-        </methods>
-      </class> <!-- Appium.AppiumAutomation.AD_MiscellanousActionsTest -->
-      <class name="Appium.AppiumAutomation.GS_eCommerce_TC4_HybridApp">
-        <methods>
-          <include name="ConfigureAppium"/>
-          <include name="FillForm"/>
-          <include name="tearDown"/>
-        </methods>
-      </class> <!-- Appium.AppiumAutomation.GS_eCommerce_TC4_HybridApp -->
-      <class name="Appium.AppiumAutomation.AD_DragDropTest">
-        <methods>
-          <include name="ConfigureAppium"/>
-          <include name="tearDown"/>
-          <include name="DragDrop"/>
-        </methods>
-      </class> <!-- Appium.AppiumAutomation.AD_DragDropTest -->
-      <class name="Appium.AppiumAutomation.GS_eCommerce_TC3_TotalAmount">
-        <methods>
-          <include name="ConfigureAppium"/>
-          <include name="FillForm"/>
-          <include name="tearDown"/>
-        </methods>
-      </class> <!-- Appium.AppiumAutomation.GS_eCommerce_TC3_TotalAmount -->
-      <class name="Appium.AppiumAutomation.AD_AppiumBasics">
-        <methods>
-          <include name="ConfigureAppium"/>
-          <include name="AppiumTest"/>
-          <include name="tearDown"/>
-        </methods>
-      </class> <!-- Appium.AppiumAutomation.AD_AppiumBasics -->
       <class name="Appium.AppiumAutomation.AD_SwipeTest">
         <methods>
           <include name="swipe"/>
@@ -59,20 +17,27 @@
           <include name="tearDown"/>
         </methods>
       </class> <!-- Appium.AppiumAutomation.AD_SwipeTest -->
-      <class name="Appium.AppiumAutomation.GS_eCommerce_TC1_ProductAndCartCompare">
+      <class name="Appium.AppiumAutomation.AD_LongPress">
         <methods>
           <include name="ConfigureAppium"/>
+          <include name="longPressTest"/>
           <include name="tearDown"/>
-          <include name="FillForm"/>
         </methods>
-      </class> <!-- Appium.AppiumAutomation.GS_eCommerce_TC1_ProductAndCartCompare -->
+      </class> <!-- Appium.AppiumAutomation.AD_LongPress -->
       <class name="Appium.AppiumAutomation.AD_ScrollTest">
         <methods>
-          <include name="longPressTest"/>
           <include name="ConfigureAppium"/>
+          <include name="longPressTest"/>
           <include name="tearDown"/>
         </methods>
       </class> <!-- Appium.AppiumAutomation.AD_ScrollTest -->
+      <class name="Appium.AppiumAutomation.GS_eCommerce_TC4_HybridApp">
+        <methods>
+          <include name="ConfigureAppium"/>
+          <include name="FillForm"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- Appium.AppiumAutomation.GS_eCommerce_TC4_HybridApp -->
       <class name="Appium.AppiumAutomation.GS_eCommerce_TC2_NameFieldError">
         <methods>
           <include name="ConfigureAppium"/>
@@ -80,6 +45,13 @@
           <include name="FillForm"/>
         </methods>
       </class> <!-- Appium.AppiumAutomation.GS_eCommerce_TC2_NameFieldError -->
+      <class name="Appium.AppiumAutomation.GS_eCommerce_TC3_TotalAmount">
+        <methods>
+          <include name="ConfigureAppium"/>
+          <include name="FillForm"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- Appium.AppiumAutomation.GS_eCommerce_TC3_TotalAmount -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

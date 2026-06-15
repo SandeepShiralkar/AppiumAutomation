@@ -3,7 +3,7 @@ package Appium.AppiumAutomation;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
-public class MobileBrowserTest extends BrowserBaseTest {
+public class BR_MobileBrowserTest extends BR_BrowserBaseTest {
 	
 	@Test
 	public void testMobileBrowser() throws InterruptedException {
